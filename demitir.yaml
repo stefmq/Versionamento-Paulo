@@ -1,0 +1,25 @@
+name: Demissão
+ 
+on: aplicação de valiacão:
+    push: Comit
+    branches: [ main ]
+ 
+    jobs:
+    demitir_colaborador:
+    runs-on: ubuntu-lastest
+    step:
+    - name: 1. Exame demicional
+    run: echo "Agendar exame demicional"
+ 
+    - name: 2. Desligar acessos
+    run: acho "Desativar qualquer vínculo do colaborador"
+ 
+    - name: 3. Contato 
+    run: acho "Entrar em contato com o colaborador"
+ 
+    -name: 4. Pertences
+    run: acho "Receber todos os pertences do colaborador"
+ 
+    -name: 5. Saída
+    run: acho "Acompanhar o colaborador até a saída"
+ 
